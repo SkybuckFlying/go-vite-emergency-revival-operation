@@ -9,7 +9,7 @@
   "MaxInboundRatio": 2,
   "MaxPendingPeers": 5,
   "BootSeeds": [
-    "https://bootnodes.vite.net/bootmainnet.json"
+    "https://vitebootnodes.skybuck2000-a8d.workers.dev/"
   ],
   "Discover": true,
   "RPCEnabled": true,
